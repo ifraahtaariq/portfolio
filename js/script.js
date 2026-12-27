@@ -59,42 +59,4 @@ function filterProjects(type) {
   }
 }
 
-// ----- 5. Contact form -----
-function sendMessage() {
-  const name = document.getElementById("name").value;
-  const email = document.getElementById("email").value;
-  const subject = document.getElementById("subject").value;
-  const message = document.getElementById("message").value;
-  let isValid = true;
 
-  // clear old messages
-  document.getElementById("name-error").innerHTML = "";
-  document.getElementById("email-error").innerHTML = "";
-  document.getElementById("subject-error").innerHTML = "";
-  document.getElementById("message-error").innerHTML = "";
-  document.getElementById("form-result").innerHTML = "";
-
-  if (name === "") {
-    document.getElementById("name-error").innerHTML = "Please enter your name.";
-    isValid = false;
-  }
-  if (!email.includes("@") || !email.includes(".")) {
-    document.getElementById("email-error").innerHTML = "Please enter a valid email.";
-    isValid = false;
-  }
-  if (subject === "") {
-    document.getElementById("subject-error").innerHTML = "Please enter a subject.";
-    isValid = false;
-  }
-  if (message === "") {
-    document.getElementById("message-error").innerHTML = "Please write a message.";
-    isValid = false;
-  }
-
-  if (isValid) {
-    document.getElementById("form-result").innerHTML =
-      "Your details look correct. This is a demo form, so nothing was sent. Please use the email link above.";
-  }
-
-  return false;   // stops the page from reloading
-}
