@@ -105,23 +105,29 @@
     <section class="section" id="contact">
       <h2>Contact</h2>
       <p>Email <a href="mailto:ifraah.taariq@gmail.com">ifraah.taariq@gmail.com</a> or connect on <a href="https://www.linkedin.com/in/ifrah-tariq157/" target="_blank" rel="noopener">LinkedIn</a>.</p>
-      <p class="small">This is a demonstration form: it checks your details but does not send them. To reach me, use the email link above.</p>
-      <form class="box" onsubmit="return sendMessage()" novalidate>
-        <label for="name">Your name</label>
-        <input type="text" id="name">
-        <p class="error" id="name-error"></p>
-        <label for="email">Your email</label>
-        <input type="email" id="email">
-        <p class="error" id="email-error"></p>
-        <label for="subject">Subject</label>
-        <input type="text" id="subject">
-        <p class="error" id="subject-error"></p>
-        <label for="message">Message</label>
-        <textarea id="message" rows="5"></textarea>
-        <p class="error" id="message-error"></p>
-        <button class="button" type="submit">Check message</button>
-        <p id="form-result"></p>
-      </form>
+      
+     
+<form class="box" action="https://formsubmit.co/ifraah.taariq@gmail.com" method="POST">
+  
+  <input type="hidden" name="_subject" value="New Portfolio Contact Message">
+  <input type="hidden" name="_template" value="table">
+
+  <label for="name">Your name</label>
+  <input type="text" id="name" name="name" required>
+  
+  <label for="email">Your email</label>
+  <input type="email" id="email" name="email" required>
+  
+  <label for="subject">Subject</label>
+  <input type="text" id="subject" name="subject" required>
+  
+  <label for="message">Message</label>
+  <textarea id="message" name="message" rows="5" required></textarea>
+  
+  <button class="button" type="submit">Send Message</button>
+
+</form>
+
     </section>
   </main>
 
