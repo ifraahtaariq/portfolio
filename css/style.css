@@ -23,7 +23,7 @@ img { display: block; width: 100%; }
 a { color: #f4ede1; }
 h1, h2, h3 { font-weight: 500; line-height: 1.05; }
 h1 {
-  font-size: 80px;
+ font-size: clamp(38px, 6vw, 60px);
   text-transform: uppercase;
   letter-spacing: -2px;
   margin-bottom: 20px;
@@ -91,7 +91,11 @@ p { margin-bottom: 12px; }
   background: linear-gradient(135deg, #2f4156, #1d242e 60%, #4a3d35);
   animation: appear 0.8s;
 }
-.hero h1 { font-size: 150px; letter-spacing: -6px; line-height: 0.9; }
+.hero h1 {
+  font-size: clamp(48px, 9vw, 100px);
+  letter-spacing: -4px;
+  line-height: 0.95;
+}
 @keyframes appear {
   from { transform: translateY(20px); }
   to { transform: translateY(0); }
@@ -277,3 +281,4 @@ pre { background: #12161c; padding: 14px; border-radius: 12px; overflow: auto; f
   .card img, .picture img { height: 320px; }
   #video-frame.wide { height: 230px; }
 }
+/* Smaller headings on the About page */
